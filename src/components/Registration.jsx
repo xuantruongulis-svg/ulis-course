@@ -6,9 +6,6 @@ export default function Registration() {
                     {/* Left side: Image */}
                     <div className="registration-image">
                         <img src="/images/registration.png" alt="Đồng Hành Cùng Dự Án" className="reg-img" />
-                        <div className="image-placeholder">
-                            <span>Khu vực chèn ảnh</span>
-                        </div>
                     </div>
 
                     {/* Right side: Content & Form */}

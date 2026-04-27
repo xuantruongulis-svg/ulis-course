@@ -64,6 +64,9 @@ export default function Testimonials() {
                 <div className="text-center mb-60">
                     <span className="section-tag">Đánh giá thực tế</span>
                     <h2 className="section-title">Sinh Viên Nói Gì Về Chúng Tôi</h2>
+                    <p className="section-subtitle">
+                        Những phản hồi ngắn gọn từ sinh viên ULIS sau khi trải nghiệm cách tìm môn học, đọc review và lên kế hoạch học tập.
+                    </p>
                 </div>
                 
                 <div className="testimonials-split-layout">

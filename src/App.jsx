@@ -2,11 +2,11 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import Problem from './components/Problem';
 import Benefits from './components/Benefits';
-import Testimonials from './components/Testimonials';
-import CourseSpinner from './components/CourseSpinner';
+import CourseReviews from './components/CourseReviews';
+import StudyGuide from './components/StudyGuide';
+import WebFeedback from './components/WebFeedback';
 import Registration from './components/Registration';
 import Footer from './components/Footer';
-import './index.css';
 
 function App() {
   return (
@@ -15,8 +15,9 @@ function App() {
       <Hero />
       <Problem />
       <Benefits />
-      <Testimonials />
-      <CourseSpinner />
+      <CourseReviews />
+      <StudyGuide />
+      <WebFeedback />
       <Registration />
       <Footer />
     </div>

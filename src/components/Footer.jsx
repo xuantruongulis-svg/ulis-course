@@ -1,6 +1,6 @@
 export default function Footer() {
     return (
-        <footer className="modern-footer">
+        <footer className="modern-footer" id="contact">
             <div className="container">
                 <div className="footer-top">
                     <div className="footer-brand">
